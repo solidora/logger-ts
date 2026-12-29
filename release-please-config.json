@@ -1,5 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/googleapis/release-please/main/schemas/config.json",
+  "bootstrap-sha": "0b3be10e36b7e504408667acf8600e0817d85945",
   "changelog-path": "CHANGELOG.md",
   "include-component-in-tag": true,
   "bump-minor-pre-major": true,
