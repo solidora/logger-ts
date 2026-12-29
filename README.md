@@ -1,5 +1,7 @@
 # @solidora/logger
 
+[![CodSpeed](https://img.shields.io/endpoint?url=https://codspeed.io/badge.json)](https://app.codspeed.io/solidora/logger-ts?utm_source=badge)
+
 ## Solid logger. Own logs. Better tests.
 
 <p align="center">
@@ -11,10 +13,17 @@
   </a>
 </p>
 
+Injectable logging for TypeScript and JavaScript: `error`, `warn`, `info`, `debug` and `trace`, sent to the console, to your own functions, or to a tool such as pino or winston.  
+Swap in a deterministic provider when tests need to read what was logged.
+
+**`@solidora/logger` is still in a PRE-MAJOR version and subject to BREAKING CHANGES!**
+
+See [packages/core](./packages/core) for the API and details.
+
 ## Compatibility
 
 [See compatibility](https://solidora.github.io/typescript/#compatibility)
 
 ## License
 
-[MIT](./LICENSE)
+[MIT](https://github.com/solidora/logger-ts/blob/main/LICENSE)
