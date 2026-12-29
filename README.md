@@ -1,6 +1,6 @@
-# @solidora
+# @solidora/logger
 
-## Solid core. Own state. Better tests.
+## Solid logger. Own logs. Better tests.
 
 <p align="center">
   <a href="https://solidora.github.io">
