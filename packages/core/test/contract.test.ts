@@ -139,7 +139,7 @@ describe.for(Object.entries(modes))("callbacks, %s", ([, create]) => {
     expect(() => log("fatal" as LogLevel, "a")).toThrow(
       'log() takes "error", "warn", "info", "debug" or "trace", not "fatal"',
     );
-    expect(() => log(1 as unknown as LogLevel, "a")).toThrow(/not 1$/);
+    expect(() => log(Number.NaN as unknown as LogLevel, "a")).toThrow(/not NaN$/);
   });
 
   it.for([...Object.values(setters), "withLog"] as const)(
