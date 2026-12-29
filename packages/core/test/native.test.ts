@@ -119,6 +119,15 @@ describe("asNative()", () => {
     );
   });
 
+  it("takes as many callbacks as levels sent to the console", () => {
+    const logger = create((native) =>
+      native.withInfo(() => calls.push(["callback"])).withConsoleForwarding({ levels: ["error"] }),
+    );
+    logger.info("a");
+    logger.error("b");
+    expect(calls).toEqual([["callback"], ["error", "b"]]);
+  });
+
   it("is silent for a level without a destination", () => {
     const messages: string[] = [];
     const logger = create((native) => native.withError((message) => messages.push(message)));
