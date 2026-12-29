@@ -1,5 +1,6 @@
 # @solidora/logger
 
+[![Open in StackBlitz](https://developer.stackblitz.com/img/open_in_stackblitz_small.svg)](https://stackblitz.com/github/solidora/logger-ts/tree/main/playground)
 [![CodSpeed](https://img.shields.io/endpoint?url=https://codspeed.io/badge.json)](https://app.codspeed.io/solidora/logger-ts?utm_source=badge)
 
 ## Solid logger. Own logs. Better tests.
