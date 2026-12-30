@@ -49,6 +49,13 @@ const logMany =
   };
 
 describe("native provider", () => {
+  test("create", async ({ bench }) => {
+    await bench("create a provider", () =>
+      createLoggerProvider()
+        .asNative((native) => native.withLog(receive))
+        .create()).run();
+  });
+
   const own = createLoggerProvider()
     .asNative((native) => withOwn(native.withLog(receive)))
     .create();
